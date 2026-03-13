@@ -1,0 +1,6 @@
+/config/db.credentials.php
+/uploads/
+/deploy/
+/database/
+*.zip
+*.sql
